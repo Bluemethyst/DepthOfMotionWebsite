@@ -93,7 +93,6 @@ em { font-weight: 400; }
 .offering h3 { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 13px; }
 .offering h3 span { font: 26px var(--body); }
 .offering p { max-width: 355px; font-size: 20px; }
-.number { position: absolute; z-index: 1; top: 16px; left: 18px; font-family: var(--sans); font-size: 11px; letter-spacing: .15em; color: var(--cream); background: var(--blue); padding: 5px 10px; }
 figcaption { margin-top: 10px; color: var(--slate); font-family: var(--sans); font-size: 10px; letter-spacing: .03em; line-height: 1.5; }
 .dark-section { background: var(--blue); color: var(--cream); }
 .dark-section, .creative, .women .page-hero, .home-hero, .site-footer { --flourish: #dbb76c; }
@@ -319,7 +318,6 @@ details p { font-size: 19px; padding: 14px 0 6px; }
 .back-to-top .spiral-arrow { width: 28px; height: 26px; flex-basis: 28px; }
 .home-hero .button { background: #571818; border: 0; font-size: 13px; font-weight: 700; letter-spacing: .14em; gap: 20px; padding: 13px 26px; }
 .home-hero .button:hover { background: #461313; color: var(--cream); }
-.home .number { background: var(--red); }
 .home .offerings-section .eyebrow, .home .about-preview .eyebrow, .home .invitation h2 { color: var(--red); }
 .home .invitation { border-top-color: var(--red); }
 .hero-rule { width: 70px; height: 1px; background: var(--gold); margin: 0 auto 35px; }

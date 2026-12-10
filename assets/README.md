@@ -56,7 +56,7 @@ Self-hosted Cormorant Garamond and EB Garamond remain in `fonts/`. The main “D
 
 The small link arrows are decorative inline SVG spirals with directional tips. They are hidden from assistive technology; the existing link text supplies the accessible name. Downward and upward variants identify scrolling/download and back-to-top links. Their shared size and colours are controlled by `.spiral-arrow` in the stylesheet.
 
-The home hero button uses a darker red (`#571818`), bolder 13px lettering and no border. Blood red (`#6B1E1E`) accents the offering numbers and small details. Adult Dance uses dusky pink and Women’s Movement uses blood red. Spiral links use blood red on light surfaces and gold on dark surfaces.
+The home hero button uses a darker red (`#571818`), bolder 13px lettering and no border. Blood red (`#6B1E1E`) accents small details. Decorative number badges have been removed from the offering cards. Adult Dance uses dusky pink and Women’s Movement uses blood red. Spiral links use blood red on light surfaces and gold on dark surfaces.
 
 The footer includes accessible Instagram and Facebook SVG icons linked to the profile URLs supplied by the customer. These are ordinary links, with no embedded feeds or tracking scripts.
 
